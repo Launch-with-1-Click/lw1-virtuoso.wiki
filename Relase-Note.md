@@ -2,6 +2,10 @@
 
 - yum update for few vulnerabilities.
 
+### Upgrade  instruction
+
+`$ yum update`
+
 ## Oct. 31. 2014
 
 - update base AMI to 2014.09.1
