@@ -1,5 +1,15 @@
+# HVM
+
 ## Feb. 11 1. 2015
 
+- base AMI to 2014.09.01(HVM)
+- virtuoso 7.1
+
+# PV
+
+## Feb. 12 1. 2015
+
+- update base AMI to 2014.09.02(PV)
 - yum update for few vulnerabilities.
 
 ### Upgrade  instruction
@@ -14,3 +24,4 @@
 ## Sep. 09. 2014
 
 - update base AMI to 2014.09
+
