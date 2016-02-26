@@ -8,10 +8,7 @@ Please fill box with your instnace_id and push `Next Step` to unlock.
 
 ![](./_images/Installation.jpg)
 
-After unlock, you can continue setup with wizard.
-
-![](./_images/Setup.jpg)
-
+After unlock, you can visit Virtuoso conductor.
 
 ## Login to conductor
 Once your AMI is running, enter the Public DNS into your web browser to access the Virtuoso interface.
